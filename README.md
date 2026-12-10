@@ -2,6 +2,31 @@
 
 Local registry for faculties, subjects, research centres, fees, guides, co-guides, referees, and scholars. Postgres 16, a Go chi API (GORM), and a Next.js App Router UI.
 
+## Start here
+
+You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. Open it once and wait until it says it is running.
+
+1. On this GitHub page, click the green **Code** button, then **Download ZIP**.
+2. Unzip the file. You should see a folder named `phdsoftware-main`.
+3. Open that folder.
+4. Start the app:
+   - **Windows:** double-click `start.bat`
+   - **Mac:** open Terminal, type `cd ` (with a space), drag the folder onto the Terminal window, press Enter, then type `./start.sh` and press Enter. If Mac says the file cannot run, type `chmod +x start.sh` once, then `./start.sh` again.
+   - **Linux:** open a terminal in this folder and run `./start.sh`
+5. The first start downloads the app and can take several minutes. Leave the window open.
+6. Open a web browser and go to [http://localhost:3000](http://localhost:3000)
+7. Sign in:
+
+| Email | Password | What you can do |
+| --- | --- | --- |
+| admin@phd.local | Admin@123 | Add, edit, and delete records |
+| entry@phd.local | Entry@123 | Add and edit records |
+| viewer@phd.local | Viewer@123 | View records only |
+
+To stop the app, click the black window and press Ctrl+C (on Mac, Control+C). Then close Docker Desktop if you want.
+
+The same passwords are filled in again each time the app starts. This copy is for use on your own computer.
+
 ## Run
 
 Host port 5432 is often already taken, so Compose publishes Postgres on **5433** by default (`HOST_DB_PORT`). Inside the Compose network the API still uses `db:5432`.
