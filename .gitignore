@@ -1,0 +1,12 @@
+.env
+uploads/
+backend/uploads/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.exe
+dist/
+bin/
+tmp/
+.DS_Store
+coverage.out

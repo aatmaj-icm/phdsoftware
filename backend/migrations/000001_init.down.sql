@@ -1,0 +1,14 @@
+DROP TABLE IF EXISTS documents;
+DROP TABLE IF EXISTS audit_logs;
+DROP TABLE IF EXISTS scholars;
+DROP TABLE IF EXISTS fees;
+DROP TABLE IF EXISTS guide_subjects;
+DROP TABLE IF EXISTS guides;
+DROP TABLE IF EXISTS research_centre_subjects;
+DROP TABLE IF EXISTS research_centres;
+DROP TABLE IF EXISTS subjects;
+DROP TABLE IF EXISTS referees;
+DROP TABLE IF EXISTS co_guides;
+DROP TABLE IF EXISTS faculties;
+DROP TABLE IF EXISTS lookup_values;
+DROP TABLE IF EXISTS users;
